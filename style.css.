@@ -1,4 +1,3 @@
-
 * {
   box-sizing: border-box;
 }
@@ -11,8 +10,6 @@ body {
   font-family: Georgia, serif;
   color: #633348;
 }
-
-/* PANTALLA DE BIENVENIDA */
 
 .inicio {
   width: min(92vw, 450px);
@@ -47,7 +44,6 @@ body {
 }
 
 /* SOBRE */
-
 .sobre-container {
   display: none;
   text-align: center;
@@ -99,7 +95,6 @@ body {
 }
 
 /* CARTA */
-
 .carta {
   display: none;
   width: min(92vw, 500px);
@@ -127,8 +122,6 @@ body {
   margin-bottom: 20px;
 }
 
-/* ANIMACIÓN DE LA CARTA */
-
 @keyframes aparecer {
   0% {
     opacity: 0;
@@ -140,8 +133,6 @@ body {
     transform: translateY(0) scale(1);
   }
 }
-
-/* CORAZONES FLOTANTES */
 
 .corazon-flotante {
   position: fixed;
@@ -158,8 +149,8 @@ body {
     opacity: 0;
   }
 }
-/* SORPRESA FINAL */
 
+/* SORPRESA FINAL */
 .sorpresa {
   margin-top: 35px;
   padding: 25px 15px;
@@ -179,4 +170,4 @@ body {
   color: #9c4566;
   font-size: 16px;
   line-height: 1.7;
-  }
+}
