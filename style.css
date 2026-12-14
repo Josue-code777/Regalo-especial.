@@ -1,0 +1,182 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 25px 12px;
+  background: #fce4ec;
+  font-family: Georgia, serif;
+  color: #633348;
+}
+
+/* PANTALLA DE BIENVENIDA */
+
+.inicio {
+  width: min(92vw, 450px);
+  margin: 15vh auto 0;
+  padding: 30px 20px;
+  text-align: center;
+  background: #fff5f8;
+  border: 1px solid #f3c6d5;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px #d88da555;
+}
+
+.inicio h1 {
+  color: #d45d87;
+  font-size: 25px;
+}
+
+.inicio p {
+  font-size: 16px;
+  margin: 20px 0;
+}
+
+.inicio button {
+  background: #e98aaa;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  padding: 13px 24px;
+  font-family: Georgia, serif;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+/* SOBRE */
+
+.sobre-container {
+  display: none;
+  text-align: center;
+  margin: 100px auto 30px;
+}
+
+.sobre {
+  width: 250px;
+  height: 165px;
+  margin: auto;
+  background: #f8a9c4;
+  border-radius: 8px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 8px 20px #d88da5;
+  cursor: pointer;
+}
+
+.solapa {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 0;
+  height: 0;
+  border-left: 125px solid transparent;
+  border-right: 125px solid transparent;
+  border-top: 90px solid #f48fb1;
+}
+
+.corazon {
+  font-size: 35px;
+  z-index: 1;
+}
+
+.sobre p {
+  z-index: 1;
+  color: #7b2948;
+  font-size: 17px;
+  margin-top: 8px;
+}
+
+.instruccion {
+  color: #9c4566;
+  margin-top: 25px;
+  font-size: 15px;
+}
+
+/* CARTA */
+
+.carta {
+  display: none;
+  width: min(92vw, 500px);
+  margin: 25px auto;
+  padding: 28px 23px;
+  background: #fffafc;
+  border: 1px solid #f3c6d5;
+  border-radius: 18px;
+  box-shadow: 0 10px 30px #d88da555;
+  color: #633348;
+  line-height: 1.9;
+  text-align: left;
+  animation: aparecer 1.2s ease forwards;
+}
+
+.carta h2 {
+  text-align: center;
+  color: #d45d87;
+  font-size: 23px;
+  margin-bottom: 22px;
+}
+
+.carta p {
+  font-size: 15px;
+  margin-bottom: 20px;
+}
+
+/* ANIMACIÓN DE APARICIÓN */
+
+@keyframes aparecer {
+  0% {
+    opacity: 0;
+    transform: translateY(80px) scale(0.85);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* CORAZONES FLOTANTES */
+
+.corazon-flotante {
+  position: fixed;
+  bottom: -30px;
+  font-size: 22px;
+  pointer-events: none;
+  z-index: 10;
+  animation: flotar 5s linear forwards;
+}
+
+@keyframes flotar {
+  to {
+    transform: translateY(-110vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+/* SORPRESA FINAL */
+
+.sorpresa {
+  margin-top: 35px;
+  padding: 25px 15px;
+  text-align: center;
+  background: #fff0f5;
+  border: 1px dashed #e98aaa;
+  border-radius: 15px;
+  animation: aparecer 2s ease forwards;
+}
+
+.sorpresa h2 {
+  color: #d45d87;
+  font-size: 21px;
+}
+
+.sorpresa p {
+  color: #9c4566;
+  font-size: 16px;
+  line-height: 1.7;
+}
